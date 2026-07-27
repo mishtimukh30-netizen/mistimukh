@@ -1,0 +1,6 @@
+{
+  "name": "Gourmet Haven",
+  "description": "Gourmet Haven Restaurant - Explore food menu, prices, branch locations, restaurant logo, reserve tables, and order delicious meals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
